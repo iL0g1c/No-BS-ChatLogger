@@ -22,7 +22,9 @@ SESSION_ID = insert_here
 ACCOUNT_ID = insert_here
 ```
 ENDPOINT: I am not allowed to give you the endpoint as that would get me in trouble the GMRP cabinet, so you will have to find that yourself.
+
 ACCOUNT_ID: This is the numbers you see on the account page on GeoFS.
+
 #### Obtaining the Session ID
 1. Log into your account on the simulator and join. Make sure multiplayer is turned on.
 2. Once the sim loads, you need to open chrome dev tool. (You can look up how to do it, but the easiest way is to right click on the ui bar at the bottom and then click inspect.)
