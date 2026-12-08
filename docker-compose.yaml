@@ -1,0 +1,8 @@
+services:
+  chat-logger:
+    build: .
+    container_name: geofs-chat-logger
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
